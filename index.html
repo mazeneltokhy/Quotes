@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- mine font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!-- second font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<!-- fontawesome sheet -->
+    <!-- <link rel="stylesheet" href="./css/all.css"> -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <!-- bootstrap sheet -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+
+    <!-- main style =====-->
+    <link rel="stylesheet" href="./css/index.css">
+    <!-- media styel===== -->
+    <link rel="stylesheet" href="./css/medie.css">
+</head>
+
+<body>
+<div class="container vh-100 py-5 d-flex flex-column justify-content-start align-items-center text-center">
+
+    <h1 class="fw-bold mb-2 ">Quote of the Day</h1>
+
+    <p class="">Press the button below to recieve a random quote!</p>
+<button class="fw-semibold my-2 py-3 rounded-1 w-25 btn border-success-subtle" onclick="generateQuote()">New Quote</button>
+<article class="p-4 my-3 d-none rounded-1 btn border border-black ">
+    <p id="quote" class="pb-2 fw-bold"></p>
+    <p id="author" class="fw-bold"></p>
+</article>
+</div>
+
+
+    <!-- js sheet==================== -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+<script src="./js/index.js"></script>
+</body>
+
+</html>
